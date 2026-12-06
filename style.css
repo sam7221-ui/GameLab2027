@@ -1,10 +1,48 @@
 body
 {
-    background-color: rgb(2, 2, 80);
+    background-color: rgb(25, 28, 88);
 }
 
-.en-tete-index img
+.en-tete-index
 {
-    width: 7vw;
-    background-color:rgb(2, 2, 80); ;
+    display: flex;
+    justify-content: space-between;
+    font-family: 'Inter', sans-serif;
+    height: 12vh;
+    width: 99vw;
+    flex: 1;
+}
+
+.block-top-header img
+{
+    height: 15vh;
+    width: 10vw;
+}
+
+.navigation
+{
+    display: flex;
+    align-items: center;
+    gap: 2vw;
+}
+
+.navigation a
+{
+    color: white;
+    text-decoration: none; 
+    
+}
+
+.block-bottom-header img
+{
+     height: 5vh;
+     width: 3vw;
+}
+
+.block-bottom-header
+{
+    display: flex;
+    align-items: center;
+    gap: 2.5vw;
+    margin-left: 2vw ;
 }
