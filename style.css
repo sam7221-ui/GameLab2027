@@ -1,6 +1,7 @@
 body
 {
     background-color: rgb(25, 28, 88);
+    margin: 0;
 }
 
 .en-tete-index
@@ -9,7 +10,7 @@ body
     justify-content: space-between;
     font-family: 'Inter', sans-serif;
     height: 12vh;
-    width: 99vw;
+    width: 100%;
     flex: 1;
 }
 
@@ -49,8 +50,8 @@ body
 
 .block-bottom-header img
 {
-     height: 5vh;
-     width: 3vw;
+    height: 5vh;
+    width: 3vw;
 }
 
 
@@ -65,6 +66,8 @@ body
     justify-content: center;
     background-image: url(img/foret-pixelart.png);
     background-size: contain;
+    color: rgb(255, 247, 247);
+    font-family: "Manrope", system-ui, sans-serif;
 }
 
 .span-section-hero
@@ -88,8 +91,53 @@ body
     font-family: "Manrope", system-ui, sans-serif;
 }
 
-.section-hero h1,h2
+
+.block-nouveaute
 {
-    color: rgb(255, 247, 247);
+    display: flex;
+    justify-content: flex-start;
+    margin: 5vw;
+    gap: 2vw;
+    flex-direction: column
+}
+
+
+.block-nouveaute a
+{
+    text-decoration: none;
+    color: white;
     font-family: "Manrope", system-ui, sans-serif;
 }
+
+
+.block-nouveaute h2
+{
+    color: white;
+    font-family: "Manrope", system-ui, sans-serif;
+    margin: 0;
+}
+
+.block-nouveaute h3
+{
+    color: white;
+    font-family: "Manrope", system-ui, sans-serif;
+    margin: 0;
+}
+
+.catalogue-nouvelle-serie
+{
+    display: flex;
+    justify-content: center;
+    gap: 5vw;
+    padding: 0.5vw, 0.5vw;
+}
+
+.catalogue-nouvelle-serie img
+{
+    width: 25vw;
+    height: 75vh;
+    object-fit: cover; 
+    border-radius: 10px;
+}
+
+
